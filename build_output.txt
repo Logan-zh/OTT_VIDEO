@@ -1,0 +1,1889 @@
+
+> ott-video-nest@0.2.0 build
+> nest build
+
+node.exe : [96mnextjs/app/auth/callback/page.tsx[0m:[93m2[0m:[93m27[0m - 
+[91merror[0m[90m TS2307: [0mCannot find module 'react' or its corresponding
+ type declarations.
+¦ì©ó ½u¸ô:1 ¦r¤¸:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([96mnextjs/app...e declarations. 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+[7m2[0m import { useEffect } from 'react';
+[7m [0m [91m                          ~~~~~~~[0m
+[96mnextjs/app/auth/callback/page.tsx[0m:[93m3[0m:[93m44[0m - [91merror
+[0m[90m TS2307: [0mCannot find module 'next/navigation' or its corresponding 
+type declarations.
+
+[7m3[0m import { useSearchParams, useRouter } from 'next/navigation';
+[7m [0m [91m                                           ~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/auth/callback/page.tsx[0m:[93m4[0m:[93m23[0m - [91merror
+[0m[90m TS2307: [0mCannot find module '@/lib/api' or its corresponding type d
+eclarations.
+
+[7m4[0m import { getMe } from '@/lib/api';
+[7m [0m [91m                      ~~~~~~~~~~~[0m
+[96mnextjs/app/auth/callback/page.tsx[0m:[93m5[0m:[93m25[0m - [91merror
+[0m[90m TS2307: [0mCannot find module '@/lib/auth-context' or its correspondi
+ng type declarations.
+
+[7m5[0m import { useAuth } from '@/lib/auth-context';
+[7m [0m [91m                        ~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/auth/callback/page.tsx[0m:[93m21[0m:[93m5[0m - [91merror
+[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m21[0m     <div className="min-h-screen flex items-center justify-center">
+[7m  [0m [91m    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~[0m
+[96mnextjs/app/auth/callback/page.tsx[0m:[93m22[0m:[93m7[0m - [91merror
+[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m22[0m       <p style={{ color: 'var(--text-secondary)' }}>Signing you in??
+/p>
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m1[0m:[93m31[0m - [91merror[0m[90m TS2
+307: [0mCannot find module 'next' or its corresponding type declarations.
+
+[7m1[0m import type { Metadata } from 'next';
+[7m [0m [91m                              ~~~~~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m2[0m:[93m31[0m - [91merror[0m[90m TS2
+307: [0mCannot find module 'next/font/google' or its corresponding type declar
+ations.
+
+[7m2[0m import { Inter, Outfit } from 'next/font/google';
+[7m [0m [91m                              ~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m4[0m:[93m20[0m - [91merror[0m[90m TS2
+307: [0mCannot find module '@/components/Navbar' or its corresponding type dec
+larations.
+
+[7m4[0m import Navbar from '@/components/Navbar';
+[7m [0m [91m                   ~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m5[0m:[93m30[0m - [91merror[0m[90m TS2
+307: [0mCannot find module '@/lib/auth-context' or its corresponding type decl
+arations.
+
+[7m5[0m import { AuthProvider } from '@/lib/auth-context';
+[7m [0m [91m                             ~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m14[0m:[93m62[0m - [91merror[0m[90m TS
+2503: [0mCannot find namespace 'React'.
+
+[7m14[0m export default function RootLayout({ children }: { children: React.R
+eactNode }) {
+[7m  [0m [91m                                                             ~~
+~~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m16[0m:[93m5[0m - [91merror[0m[90m TS1
+7004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m16[0m     <html lang="zh-TW" className={outfit.variable}>
+[7m  [0m [91m    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m17[0m:[93m7[0m - [91merror[0m[90m TS1
+7004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m17[0m       <body>
+[7m  [0m [91m      ~~~~~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m18[0m:[93m9[0m - [91merror[0m[90m TS1
+7004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m18[0m         <AuthProvider>
+[7m  [0m [91m        ~~~~~~~~~~~~~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m19[0m:[93m11[0m - [91merror[0m[90m TS
+17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m19[0m           <Navbar />
+[7m  [0m [91m          ~~~~~~~~~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m20[0m:[93m11[0m - [91merror[0m[90m TS
+17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m20[0m           <main>{children}</main>
+[7m  [0m [91m          ~~~~~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m21[0m:[93m11[0m - [91merror[0m[90m TS
+17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m21[0m           <footer className="px-[5%] py-16 text-center mt-24" style=
+{{ borderTop: '1px solid var(--surface)', color: 'var(--text-secondary)' }}>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m22[0m:[93m13[0m - [91merror[0m[90m TS
+17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m22[0m             <div className="text-2xl font-black bg-gradient-to-r fro
+m-accent to-accent-light bg-clip-text text-transparent mb-4">ASTRA</div>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/layout.tsx[0m:[93m23[0m:[93m13[0m - [91merror[0m[90m TS
+17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m23[0m             <p className="text-sm">&copy; 2026 AstraStream. All righ
+ts reserved. Powered by NestJS + Next.js</p>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m1[0m:[93m31[0m - [91merror[0m
+[90m TS2307: [0mCannot find module '@/lib/api' or its corresponding type decla
+rations.
+
+[7m1[0m import { getLivestream } from '@/lib/api';
+[7m [0m [91m                              ~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m2[0m:[93m26[0m - [91merror[0m
+[90m TS2307: [0mCannot find module 'next/navigation' or its corresponding type
+ declarations.
+
+[7m2[0m import { notFound } from 'next/navigation';
+[7m [0m [91m                         ~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m9[0m:[93m5[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m9[0m     <div className="max-w-5xl mx-auto px-5 pt-28 pb-16">
+[7m [0m [91m    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m11[0m:[93m7[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m11[0m       <div className="rounded-2xl overflow-hidden shadow-[0_20px_50p
+x_rgba(0,0,0,0.5)] mb-8 relative">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m12[0m:[93m9[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m 12[0m         <video
+[7m   [0m [91m        ~~~~~~[0m
+[7m 13[0m           id="live-player"
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 19[0m           data-src={stream.stream_url}
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 20[0m         />
+[7m   [0m [91m~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m21[0m:[93m9[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m21[0m         <div className="absolute top-4 left-4 flex gap-3">
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m22[0m:[93m11[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m22[0m           <span className="live-badge">
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m23[0m:[93m13[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m23[0m             <span className="w-1.5 h-1.5 rounded-full bg-white anima
+te-pulse inline-block" /> LIVE
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m25[0m:[93m11[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m25[0m           <span className="px-3 py-1 rounded-full text-xs font-bold 
+bg-black/60 text-white">
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m31[0m:[93m7[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m 31[0m       <script
+[7m   [0m [91m      ~~~~~~~[0m
+[7m 32[0m         dangerouslySetInnerHTML={{
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 53[0m         }}
+[7m   [0m [91m~~~~~~~~~~[0m
+[7m 54[0m       />
+[7m   [0m [91m~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m56[0m:[93m7[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m56[0m       <div className="mb-3">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m57[0m:[93m9[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m57[0m         <span className="live-badge mr-3">LIVE</span>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m58[0m:[93m9[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m58[0m         <span className="text-2xl font-black">{stream.title}</span>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m61[0m:[93m7[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m61[0m       <div className="flex gap-4 text-sm mb-4" style={{ color: 'var(
+--text-secondary)' }}>
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m62[0m:[93m9[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m62[0m         <span>{stream.username}</span>
+[7m  [0m [91m        ~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m63[0m:[93m9[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m63[0m         <span>Â·</span>
+[7m  [0m [91m        ~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m64[0m:[93m9[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m64[0m         <span>{stream.viewer_count?.toLocaleString()} watching</span
+>
+[7m  [0m [91m        ~~~~~~[0m
+[96mnextjs/app/live/[id]/page.tsx[0m:[93m67[0m:[93m7[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m67[0m       <p className="leading-relaxed" style={{ color: 'var(--text-sec
+ondary)' }}>{stream.description}</p>
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m2[0m:[93m37[0m - [91merror[0m[90m
+ TS2307: [0mCannot find module 'react' or its corresponding type declarations.
+
+[7m2[0m import { FormEvent, useState } from 'react';
+[7m [0m [91m                                    ~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m3[0m:[93m27[0m - [91merror[0m[90m
+ TS2307: [0mCannot find module 'next/navigation' or its corresponding type dec
+larations.
+
+[7m3[0m import { useRouter } from 'next/navigation';
+[7m [0m [91m                          ~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m4[0m:[93m18[0m - [91merror[0m[90m
+ TS2307: [0mCannot find module 'next/link' or its corresponding type declarati
+ons.
+
+[7m4[0m import Link from 'next/link';
+[7m [0m [91m                 ~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m5[0m:[93m41[0m - [91merror[0m[90m
+ TS2307: [0mCannot find module '@/lib/api' or its corresponding type declarati
+ons.
+
+[7m5[0m import { login, GOOGLE_LOGIN_URL } from '@/lib/api';
+[7m [0m [91m                                        ~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m6[0m:[93m25[0m - [91merror[0m[90m
+ TS2307: [0mCannot find module '@/lib/auth-context' or its corresponding type 
+declarations.
+
+[7m6[0m import { useAuth } from '@/lib/auth-context';
+[7m [0m [91m                        ~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m31[0m:[93m5[0m - [91merror[0m[90m
+ TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m31[0m     <div className="min-h-screen flex items-center justify-center px
+-5">
+[7m  [0m [91m    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m32[0m:[93m7[0m - [91merror[0m[90m
+ TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m32[0m       <div className="w-full max-w-md">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m33[0m:[93m9[0m - [91merror[0m[90m
+ TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m33[0m         <div className="text-center mb-10">
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m34[0m:[93m11[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m34[0m           <div className="text-4xl font-black bg-gradient-to-r from-
+accent to-accent-light bg-clip-text text-transparent mb-2">ASTRA</div>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m35[0m:[93m11[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m35[0m           <h1 className="text-2xl font-bold">Sign In</h1>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m38[0m:[93m9[0m - [91merror[0m[90m
+ TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m38[0m         <div className="rounded-3xl p-8" style={{ background: 'rgba(
+20,20,24,0.6)', border: '1px solid var(--surface)', backdropFilter: 'blur(10px)
+' }}>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m40[0m:[93m13[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m40[0m             <div className="mb-4 px-4 py-3 rounded-xl text-sm text-r
+ed-400" style={{ background: 'rgba(255,71,87,0.1)', border: '1px solid #ff4757'
+ }}>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m45[0m:[93m11[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m45[0m           <form onSubmit={handleSubmit} className="flex flex-col gap
+-4">
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m46[0m:[93m13[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m46[0m             <div>
+[7m  [0m [91m            ~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m47[0m:[93m15[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m47[0m               <label className="block text-sm font-semibold mb-2" st
+yle={{ color: 'var(--text-secondary)' }}>Email</label>
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m48[0m:[93m15[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m48[0m               <input className="input" type="email" required value={
+email} onChange={e => setEmail(e.target.value)} placeholder="you@example.com" /
+>
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m50[0m:[93m13[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m50[0m             <div>
+[7m  [0m [91m            ~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m51[0m:[93m15[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m51[0m               <label className="block text-sm font-semibold mb-2" st
+yle={{ color: 'var(--text-secondary)' }}>Password</label>
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m52[0m:[93m15[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m52[0m               <input className="input" type="password" required valu
+e={password} onChange={e => setPassword(e.target.value)} placeholder="?¢â€¢â€¢â€¢â€
+¢â€¢â€¢â€? />
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m54[0m:[93m13[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m54[0m             <button type="submit" disabled={loading} className="btn-
+primary justify-center mt-2 disabled:opacity-50">
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m59[0m:[93m11[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m59[0m           <div className="my-6 flex items-center gap-4">
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m60[0m:[93m13[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m60[0m             <div className="flex-1 h-px" style={{ background: 'var(-
+-surface)' }} />
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m61[0m:[93m13[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m61[0m             <span className="text-xs" style={{ color: 'var(--text-se
+condary)' }}>OR</span>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m62[0m:[93m13[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m62[0m             <div className="flex-1 h-px" style={{ background: 'var(-
+-surface)' }} />
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m65[0m:[93m11[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m65[0m           <a href={GOOGLE_LOGIN_URL} className="btn-secondary justif
+y-center w-full text-sm">
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m66[0m:[93m13[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m66[0m             <svg width="18" height="18" viewBox="0 0 18 18" fill="no
+ne"><path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844a4.14 4.14 0 0
+ 1-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615Z" fill="#4285F4"
+/><path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.
+048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18Z" fill
+="#34A853"/><path d="M3.964 10.71A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1
+.71V4.958H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.042l3.007-2.332Z" 
+fill="#FBBC05"/><path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463
+.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.958L3.964 7.29C4.672 5.163 6.656 3.5
+8 9 3.58Z" fill="#EA4335"/></svg>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m66[0m:[93m73[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m66[0m             <svg width="18" height="18" viewBox="0 0 18 18" fill="no
+ne"><path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844a4.14 4.14 0 0
+ 1-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615Z" fill="#4285F4"
+/><path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.
+048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18Z" fill
+="#34A853"/><path d="M3.964 10.71A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1
+.71V4.958H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.042l3.007-2.332Z" 
+fill="#FBBC05"/><path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463
+.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.958L3.964 7.29C4.672 5.163 6.656 3.5
+8 9 3.58Z" fill="#EA4335"/></svg>
+[7m  [0m [91m                                                               
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m66[0m:[93m229[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m66[0m             <svg width="18" height="18" viewBox="0 0 18 18" fill="no
+ne"><path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844a4.14 4.14 0 0
+ 1-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615Z" fill="#4285F4"
+/><path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.
+048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18Z" fill
+="#34A853"/><path d="M3.964 10.71A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1
+.71V4.958H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.042l3.007-2.332Z" 
+fill="#FBBC05"/><path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463
+.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.958L3.964 7.29C4.672 5.163 6.656 3.5
+8 9 3.58Z" fill="#EA4335"/></svg>
+[7m  [0m [91m                                                               
+                                                                               
+                                                                               
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m66[0m:[93m397[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m66[0m             <svg width="18" height="18" viewBox="0 0 18 18" fill="no
+ne"><path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844a4.14 4.14 0 0
+ 1-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615Z" fill="#4285F4"
+/><path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.
+048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18Z" fill
+="#34A853"/><path d="M3.964 10.71A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1
+.71V4.958H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.042l3.007-2.332Z" 
+fill="#FBBC05"/><path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463
+.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.958L3.964 7.29C4.672 5.163 6.656 3.5
+8 9 3.58Z" fill="#EA4335"/></svg>
+[7m  [0m [91m                                                               
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m66[0m:[93m559[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m66[0m             <svg width="18" height="18" viewBox="0 0 18 18" fill="no
+ne"><path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844a4.14 4.14 0 0
+ 1-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615Z" fill="#4285F4"
+/><path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.
+048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18Z" fill
+="#34A853"/><path d="M3.964 10.71A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1
+.71V4.958H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.042l3.007-2.332Z" 
+fill="#FBBC05"/><path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463
+.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.958L3.964 7.29C4.672 5.163 6.656 3.5
+8 9 3.58Z" fill="#EA4335"/></svg>
+[7m  [0m [91m                                                               
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m70[0m:[93m11[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m70[0m           <p className="mt-6 text-center text-sm" style={{ color: 'v
+ar(--text-secondary)' }}>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/login/page.tsx[0m:[93m72[0m:[93m13[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m72[0m             <Link href="/register" className="text-accent-light hove
+r:underline">Register</Link>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m1[0m:[93m57[0m - [91merror[0m[90m TS230
+7: [0mCannot find module '@/lib/api' or its corresponding type declarations.
+
+[7m1[0m import { getPopularLivestreams, getPopularVideos } from '@/lib/api';
+[7m [0m [91m                                                        ~~~~~~~~
+~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m2[0m:[93m28[0m - [91merror[0m[90m TS230
+7: [0mCannot find module '@/components/LivestreamCard' or its corresponding ty
+pe declarations.
+
+[7m2[0m import LivestreamCard from '@/components/LivestreamCard';
+[7m [0m [91m                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m3[0m:[93m23[0m - [91merror[0m[90m TS230
+7: [0mCannot find module '@/components/VideoCard' or its corresponding type de
+clarations.
+
+[7m3[0m import VideoCard from '@/components/VideoCard';
+[7m [0m [91m                      ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m4[0m:[93m18[0m - [91merror[0m[90m TS230
+7: [0mCannot find module 'next/link' or its corresponding type declarations.
+
+[7m4[0m import Link from 'next/link';
+[7m [0m [91m                 ~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m5[0m:[93m19[0m - [91merror[0m[90m TS230
+7: [0mCannot find module 'next/image' or its corresponding type declarations.
+
+[7m5[0m import Image from 'next/image';
+[7m [0m [91m                  ~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m18[0m:[93m5[0m - [91merror[0m[90m TS170
+04: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m18[0m     <>
+[7m  [0m [91m    ~~[0m
+[96mnextjs/app/page.tsx[0m:[93m21[0m:[93m9[0m - [91merror[0m[90m TS170
+04: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m21[0m         <section className="relative h-[80vh] w-full flex items-end 
+pb-16 px-[5%] mt-20 overflow-hidden rounded-b-[40px]">
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m22[0m:[93m11[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m 22[0m           <Image
+[7m   [0m [91m          ~~~~~~[0m
+[7m 23[0m             src={hero.thumbnail_url}
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 28[0m             unoptimized
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 29[0m           />
+[7m   [0m [91m~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m30[0m:[93m11[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m30[0m           <div className="absolute inset-0 bg-gradient-to-t from-bla
+ck/80 via-black/20 to-transparent" />
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m31[0m:[93m11[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m31[0m           <div className="relative z-10 max-w-2xl">
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m33[0m:[93m15[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m33[0m               <span className="live-badge mb-4 inline-flex">
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0
+m
+[96mnextjs/app/page.tsx[0m:[93m34[0m:[93m17[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m34[0m                 <span className="w-1.5 h-1.5 rounded-full bg-white a
+nimate-pulse inline-block" /> LIVE NOW
+[7m  [0m [91m                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m37[0m:[93m13[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m37[0m             <h1 className="text-5xl font-black mb-4 leading-tight">{
+hero.title}</h1>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m38[0m:[93m13[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m38[0m             <p className="text-lg mb-6" style={{ color: 'var(--text-
+secondary)' }}>{hero.description}</p>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m39[0m:[93m13[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m39[0m             <div className="flex gap-4">
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m40[0m:[93m15[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m40[0m               <Link
+[7m  [0m [91m              ~~~~~[0m
+[7m41[0m                 href={hero.status === 'live' ? `/live/${hero.id}` : 
+`/watch/${hero.id}`}
+[7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m42[0m                 className="btn-primary"
+[7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m43[0m               >
+[7m  [0m [91m~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m53[0m:[93m9[0m - [91merror[0m[90m TS170
+04: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m53[0m         <section className="px-[5%] py-16">
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m54[0m:[93m11[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m54[0m           <h2 className="section-title">?”´ Live Now</h2>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m55[0m:[93m11[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m55[0m           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-co
+ls-3 gap-6">
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m56[0m:[93m42[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m56[0m             {livestreams.map((s: any) => <LivestreamCard key={s.id} 
+stream={s} />)}
+[7m  [0m [91m                                         ~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m62[0m:[93m7[0m - [91merror[0m[90m TS170
+04: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m62[0m       <section className="px-[5%] pb-16">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m63[0m:[93m9[0m - [91merror[0m[90m TS170
+04: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m63[0m         <h2 className="section-title">?”¥ Popular Videos</h2>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m64[0m:[93m9[0m - [91merror[0m[90m TS170
+04: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m64[0m         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols
+-4 gap-6">
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/page.tsx[0m:[93m65[0m:[93m35[0m - [91merror[0m[90m TS17
+004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m65[0m           {videos.map((v: any) => <VideoCard key={v.id} video={v} />
+)}
+[7m  [0m [91m                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m2[0m:[93m37[0m - [91merror[0m[
+90m TS2307: [0mCannot find module 'react' or its corresponding type declaratio
+ns.
+
+[7m2[0m import { FormEvent, useState } from 'react';
+[7m [0m [91m                                    ~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m3[0m:[93m27[0m - [91merror[0m[
+90m TS2307: [0mCannot find module 'next/navigation' or its corresponding type 
+declarations.
+
+[7m3[0m import { useRouter } from 'next/navigation';
+[7m [0m [91m                          ~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m4[0m:[93m18[0m - [91merror[0m[
+90m TS2307: [0mCannot find module 'next/link' or its corresponding type declar
+ations.
+
+[7m4[0m import Link from 'next/link';
+[7m [0m [91m                 ~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m5[0m:[93m26[0m - [91merror[0m[
+90m TS2307: [0mCannot find module '@/lib/api' or its corresponding type declar
+ations.
+
+[7m5[0m import { register } from '@/lib/api';
+[7m [0m [91m                         ~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m6[0m:[93m25[0m - [91merror[0m[
+90m TS2307: [0mCannot find module '@/lib/auth-context' or its corresponding ty
+pe declarations.
+
+[7m6[0m import { useAuth } from '@/lib/auth-context';
+[7m [0m [91m                        ~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m32[0m:[93m5[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m32[0m     <div className="min-h-screen flex items-center justify-center px
+-5">
+[7m  [0m [91m    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m33[0m:[93m7[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m33[0m       <div className="w-full max-w-md">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m34[0m:[93m9[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m34[0m         <div className="text-center mb-10">
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m35[0m:[93m11[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m35[0m           <div className="text-4xl font-black bg-gradient-to-r from-
+accent to-accent-light bg-clip-text text-transparent mb-2">ASTRA</div>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m36[0m:[93m11[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m36[0m           <h1 className="text-2xl font-bold">Create Account</h1>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m39[0m:[93m9[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m39[0m         <div className="rounded-3xl p-8" style={{ background: 'rgba(
+20,20,24,0.6)', border: '1px solid var(--surface)', backdropFilter: 'blur(10px)
+' }}>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m41[0m:[93m13[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m41[0m             <div className="mb-4 px-4 py-3 rounded-xl text-sm text-r
+ed-400" style={{ background: 'rgba(255,71,87,0.1)', border: '1px solid #ff4757'
+ }}>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m46[0m:[93m11[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m46[0m           <form onSubmit={handleSubmit} className="flex flex-col gap
+-4">
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m47[0m:[93m13[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m47[0m             <div>
+[7m  [0m [91m            ~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m48[0m:[93m15[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m48[0m               <label className="block text-sm font-semibold mb-2" st
+yle={{ color: 'var(--text-secondary)' }}>Username</label>
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m49[0m:[93m15[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m49[0m               <input className="input" type="text" required value={u
+sername} onChange={e => setUsername(e.target.value)} placeholder="Your display 
+name" />
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m51[0m:[93m13[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m51[0m             <div>
+[7m  [0m [91m            ~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m52[0m:[93m15[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m52[0m               <label className="block text-sm font-semibold mb-2" st
+yle={{ color: 'var(--text-secondary)' }}>Email</label>
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m53[0m:[93m15[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m53[0m               <input className="input" type="email" required value={
+email} onChange={e => setEmail(e.target.value)} placeholder="you@example.com" /
+>
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m55[0m:[93m13[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m55[0m             <div>
+[7m  [0m [91m            ~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m56[0m:[93m15[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m56[0m               <label className="block text-sm font-semibold mb-2" st
+yle={{ color: 'var(--text-secondary)' }}>Password</label>
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m57[0m:[93m15[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m57[0m               <input className="input" type="password" required minL
+ength={6} value={password} onChange={e => setPassword(e.target.value)} placehol
+der="At least 6 characters" />
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m59[0m:[93m13[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m59[0m             <button type="submit" disabled={loading} className="btn-
+primary justify-center mt-2 disabled:opacity-50">
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m64[0m:[93m11[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m64[0m           <p className="mt-6 text-center text-sm" style={{ color: 'v
+ar(--text-secondary)' }}>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/register/page.tsx[0m:[93m66[0m:[93m13[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m66[0m             <Link href="/login" className="text-accent-light hover:u
+nderline">Sign In</Link>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m2[0m:[93m48[0m - [91merror[0m[90
+m TS2307: [0mCannot find module 'react' or its corresponding type declarations
+.
+
+[7m2[0m import { FormEvent, useEffect, useState } from 'react';
+[7m [0m [91m                                               ~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m3[0m:[93m27[0m - [91merror[0m[90
+m TS2307: [0mCannot find module 'next/navigation' or its corresponding type de
+clarations.
+
+[7m3[0m import { useRouter } from 'next/navigation';
+[7m [0m [91m                          ~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m4[0m:[93m29[0m - [91merror[0m[90
+m TS2307: [0mCannot find module '@/lib/api' or its corresponding type declarat
+ions.
+
+[7m4[0m import { uploadVideo } from '@/lib/api';
+[7m [0m [91m                            ~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m5[0m:[93m25[0m - [91merror[0m[90
+m TS2307: [0mCannot find module '@/lib/auth-context' or its corresponding type
+ declarations.
+
+[7m5[0m import { useAuth } from '@/lib/auth-context';
+[7m [0m [91m                        ~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m45[0m:[93m5[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m45[0m     <div className="max-w-2xl mx-auto px-5 pt-28 pb-16">
+[7m  [0m [91m    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m46[0m:[93m7[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m46[0m       <h1 className="text-4xl font-black mb-2">Share Your Story</h1>
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m47[0m:[93m7[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m47[0m       <p className="mb-10 text-sm" style={{ color: 'var(--text-secon
+dary)' }}>
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m52[0m:[93m9[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m52[0m         <div className="mb-6 px-4 py-3 rounded-xl text-sm text-red-4
+00" style={{ background: 'rgba(255,71,87,0.1)', border: '1px solid #ff4757' }}>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m57[0m:[93m7[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m 57[0m       <form
+[7m   [0m [91m      ~~~~~[0m
+[7m 58[0m         onSubmit={handleSubmit}
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 60[0m         style={{ background: 'rgba(20,20,24,0.5)', border: '1px sol
+id var(--surface)', backdropFilter: 'blur(10px)' }}
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 61[0m       >
+[7m   [0m [91m~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m62[0m:[93m9[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m62[0m         <div>
+[7m  [0m [91m        ~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m63[0m:[93m11[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m63[0m           <label className="block text-sm font-semibold mb-2" style=
+{{ color: 'var(--text-secondary)' }}>Title *</label>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m64[0m:[93m11[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m64[0m           <input className="input" required value={title} onChange={
+e => setTitle(e.target.value)} placeholder="Enter a catchy title" />
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m67[0m:[93m9[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m67[0m         <div>
+[7m  [0m [91m        ~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m68[0m:[93m11[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m68[0m           <label className="block text-sm font-semibold mb-2" style=
+{{ color: 'var(--text-secondary)' }}>Category</label>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m69[0m:[93m11[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m69[0m           <select className="input" value={category} onChange={e => 
+setCategory(e.target.value)}>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m71[0m:[93m15[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m71[0m               <option key={c} value={c}>{c}</option>
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m76[0m:[93m9[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m76[0m         <div>
+[7m  [0m [91m        ~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m77[0m:[93m11[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m77[0m           <label className="block text-sm font-semibold mb-2" style=
+{{ color: 'var(--text-secondary)' }}>Description</label>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m78[0m:[93m11[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m 78[0m           <textarea
+[7m   [0m [91m          ~~~~~~~~~[0m
+[7m 79[0m             className="input min-h-[100px] resize-y"
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 82[0m             placeholder="What is this video about?"
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 83[0m           />
+[7m   [0m [91m~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m86[0m:[93m9[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m86[0m         <div className="grid grid-cols-2 gap-4">
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m87[0m:[93m11[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m87[0m           <DropZone label="Thumbnail" accept="image/*" file={thumbFi
+le} onChange={setThumbFile} />
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m88[0m:[93m11[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m88[0m           <DropZone label="Video (MP4)*" accept="video/mp4,video/*" 
+file={videoFile} onChange={setVideoFile} required />
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m91[0m:[93m9[0m - [91merror[0m[90
+m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m91[0m         <button type="submit" disabled={loading || !videoFile} class
+Name="btn-primary justify-center mt-2 disabled:opacity-50">
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m104[0m:[93m5[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m104[0m     <div>
+[7m   [0m [91m    ~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m105[0m:[93m7[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m105[0m       <label className="block text-sm font-semibold mb-2" style={{ 
+color: 'var(--text-secondary)' }}>{label}</label>
+[7m   [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m106[0m:[93m7[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m106[0m       <label
+[7m   [0m [91m      ~~~~~~[0m
+[7m107[0m         className="flex flex-col items-center justify-center h-36 r
+ounded-2xl cursor-pointer transition-all"
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m108[0m         style={{ border: '2px dashed var(--surface)', background: '
+var(--bg-secondary)' }}
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m109[0m       >
+[7m   [0m [91m~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m110[0m:[93m9[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m110[0m         <span className="text-2xl mb-1">{file ? '?? : '+'}</span>
+[7m   [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m111[0m:[93m9[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m111[0m         <span className="text-xs text-center px-2" style={{ color: 
+'var(--text-secondary)' }}>
+[7m   [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/upload/page.tsx[0m:[93m114[0m:[93m9[0m - [91merror[0m[9
+0m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m114[0m         <input
+[7m   [0m [91m        ~~~~~~[0m
+[7m115[0m           type="file"
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m119[0m           onChange={e => e.target.files?.[0] && onChange(e.target.f
+iles[0])}
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~[0m
+[7m120[0m         />
+[7m   [0m [91m~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m1[0m:[93m26[0m - [91merror[0m
+[90m TS2307: [0mCannot find module '@/lib/api' or its corresponding type decl
+arations.
+
+[7m1[0m import { getVideo } from '@/lib/api';
+[7m [0m [91m                         ~~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m2[0m:[93m28[0m - [91merror[0m
+[90m TS2307: [0mCannot find module '@/components/CommentSection' or its corre
+sponding type declarations.
+
+[7m2[0m import CommentSection from '@/components/CommentSection';
+[7m [0m [91m                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m3[0m:[93m26[0m - [91merror[0m
+[90m TS2307: [0mCannot find module 'next/navigation' or its corresponding typ
+e declarations.
+
+[7m3[0m import { notFound } from 'next/navigation';
+[7m [0m [91m                         ~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m12[0m:[93m5[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m12[0m     <div className="max-w-5xl mx-auto px-5 pt-28 pb-16">
+[7m  [0m [91m    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m14[0m:[93m7[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m14[0m       <div className="rounded-2xl overflow-hidden shadow-[0_20px_50p
+x_rgba(0,0,0,0.5)] mb-8">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m16[0m:[93m11[0m - [91merror[0
+m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m16[0m           <HLSPlayer src={video.video_url} poster={video.thumbnail_u
+rl} />
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m18[0m:[93m11[0m - [91merror[0
+m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m 18[0m           <video
+[7m   [0m [91m          ~~~~~~[0m
+[7m 19[0m             className="w-full"
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 23[0m             src={video.video_url}
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 24[0m           />
+[7m   [0m [91m~~~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m29[0m:[93m7[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m29[0m       <div className="flex flex-wrap items-center gap-4 mb-3">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m30[0m:[93m9[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m30[0m         <h1 className="text-3xl font-black">{video.title}</h1>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m31[0m:[93m9[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m31[0m         <span className="px-3 py-1 rounded-full text-xs font-semibol
+d" style={{ background: 'rgba(138,63,252,0.15)', color: 'var(--accent-secondary
+)', border: '1px solid rgba(138,63,252,0.3)' }}>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m36[0m:[93m7[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m36[0m       <div className="flex gap-6 mb-4 text-sm" style={{ color: 'var(
+--text-secondary)' }}>
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m37[0m:[93m30[0m - [91merror[0
+m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m37[0m         {video.rating > 0 && <span>??{video.rating}</span>}
+[7m  [0m [91m                             ~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m38[0m:[93m9[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m38[0m         <span>{video.release_year}</span>
+[7m  [0m [91m        ~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m39[0m:[93m28[0m - [91merror[0
+m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m39[0m         {video.username && <span>By {video.username}</span>}
+[7m  [0m [91m                           ~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m42[0m:[93m7[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m42[0m       <p className="text-base leading-relaxed mb-10" style={{ color:
+ 'var(--text-secondary)' }}>{video.description}</p>
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m44[0m:[93m7[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m44[0m       <CommentSection videoId={video.id} />
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m52[0m:[93m5[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m52[0m     <>
+[7m  [0m [91m    ~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m53[0m:[93m7[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m 53[0m       <video
+[7m   [0m [91m      ~~~~~~[0m
+[7m 54[0m         id="hls-video"
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 59[0m         data-src={src}
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 60[0m       />
+[7m   [0m [91m~~~~~~~~[0m
+[96mnextjs/app/watch/[id]/page.tsx[0m:[93m61[0m:[93m7[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m 61[0m       <script
+[7m   [0m [91m      ~~~~~~~[0m
+[7m 62[0m         dangerouslySetInnerHTML={{
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 81[0m         }}
+[7m   [0m [91m~~~~~~~~~~[0m
+[7m 82[0m       />
+[7m   [0m [91m~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m2[0m:[93m48[0m - [91merr
+or[0m[90m TS2307: [0mCannot find module 'react' or its corresponding type de
+clarations.
+
+[7m2[0m import { useEffect, useState, FormEvent } from 'react';
+[7m [0m [91m                                               ~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m3[0m:[93m42[0m - [91merr
+or[0m[90m TS2307: [0mCannot find module '@/lib/api' or its corresponding typ
+e declarations.
+
+[7m3[0m import { getComments, postComment } from '@/lib/api';
+[7m [0m [91m                                         ~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m4[0m:[93m25[0m - [91merr
+or[0m[90m TS2307: [0mCannot find module '@/lib/auth-context' or its correspo
+nding type declarations.
+
+[7m4[0m import { useAuth } from '@/lib/auth-context';
+[7m [0m [91m                        ~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m5[0m:[93m18[0m - [91merr
+or[0m[90m TS2307: [0mCannot find module 'next/link' or its corresponding typ
+e declarations.
+
+[7m5[0m import Link from 'next/link';
+[7m [0m [91m                 ~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m37[0m:[93m5[0m - [91merr
+or[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m37[0m     <div className="mt-10">
+[7m  [0m [91m    ~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m38[0m:[93m7[0m - [91merr
+or[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m38[0m       <h3 className="text-xl font-bold mb-6">{comments.length} Comme
+nts</h3>
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m41[0m:[93m9[0m - [91merr
+or[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m41[0m         <form onSubmit={handleSubmit} className="mb-8 flex gap-3">
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m42[0m:[93m11[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m 42[0m           <input
+[7m   [0m [91m          ~~~~~~[0m
+[7m 43[0m             className="input flex-1"
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 46[0m             onChange={(e) => setText(e.target.value)}
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 47[0m           />
+[7m   [0m [91m~~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m48[0m:[93m11[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m 48[0m           <button
+[7m   [0m [91m          ~~~~~~~[0m
+[7m 49[0m             type="submit"
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 51[0m             className="btn-primary disabled:opacity-50"
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 52[0m           >
+[7m   [0m [91m~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m57[0m:[93m9[0m - [91merr
+or[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m57[0m         <p className="mb-6 text-sm" style={{ color: 'var(--text-seco
+ndary)' }}>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m58[0m:[93m11[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m58[0m           <Link href="/login" className="text-accent-light hover:und
+erline">Sign in</Link> to leave a comment.
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m62[0m:[93m7[0m - [91merr
+or[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m62[0m       <div className="flex flex-col gap-4">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m64[0m:[93m11[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m64[0m           <div key={c.id} className="rounded-xl p-4" style={{ backgr
+ound: 'var(--bg-secondary)', border: '1px solid var(--surface)' }}>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m65[0m:[93m13[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m65[0m             <div className="flex items-center gap-3 mb-2">
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m66[0m:[93m15[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m66[0m               <div className="w-8 h-8 rounded-full flex items-center
+ justify-center text-sm font-bold bg-accent">
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m69[0m:[93m15[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m69[0m               <span className="font-semibold text-sm">{c.username}</
+span>
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m70[0m:[93m15[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m70[0m               <span className="text-xs" style={{ color: 'var(--text-
+secondary)' }}>
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/CommentSection.tsx[0m:[93m74[0m:[93m13[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m74[0m             <p className="text-sm leading-relaxed" style={{ color: '
+var(--text-secondary)' }}>{c.content}</p>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m1[0m:[93m18[0m - [91merr
+or[0m[90m TS2307: [0mCannot find module 'next/link' or its corresponding typ
+e declarations.
+
+[7m1[0m import Link from 'next/link';
+[7m [0m [91m                 ~~~~~~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m2[0m:[93m19[0m - [91merr
+or[0m[90m TS2307: [0mCannot find module 'next/image' or its corresponding ty
+pe declarations.
+
+[7m2[0m import Image from 'next/image';
+[7m [0m [91m                  ~~~~~~~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m15[0m:[93m5[0m - [91merr
+or[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m15[0m     <Link href={`/live/${stream.id}`} className="block no-underline 
+text-inherit">
+[7m  [0m [91m    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m16[0m:[93m7[0m - [91merr
+or[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m16[0m       <div className="card cursor-pointer">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m17[0m:[93m9[0m - [91merr
+or[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m17[0m         <div className="relative w-full" style={{ aspectRatio: '16/9
+' }}>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m18[0m:[93m11[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m 18[0m           <Image
+[7m   [0m [91m          ~~~~~~[0m
+[7m 19[0m             src={stream.thumbnail_url}
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 24[0m             unoptimized
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 25[0m           />
+[7m   [0m [91m~~~~~~~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m26[0m:[93m11[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m26[0m           <div className="absolute top-3 left-3">
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m27[0m:[93m13[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m27[0m             <span className="live-badge">
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m28[0m:[93m15[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m28[0m               <span className="w-1.5 h-1.5 rounded-full bg-white ani
+mate-pulse inline-block" />
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m33[0m:[93m9[0m - [91merr
+or[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m33[0m         <div className="p-4">
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m34[0m:[93m11[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m34[0m           <div className="font-bold text-base mb-1 truncate">{stream
+.title}</div>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[
+0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m35[0m:[93m11[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m35[0m           <div className="text-sm flex items-center justify-between"
+ style={{ color: 'var(--text-secondary)' }}>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m36[0m:[93m13[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m36[0m             <span>{stream.username}</span>
+[7m  [0m [91m            ~~~~~~[0m
+[96mnextjs/components/LivestreamCard.tsx[0m:[93m37[0m:[93m13[0m - [91mer
+ror[0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m37[0m             <span>{stream.viewer_count.toLocaleString()} viewers</sp
+an>
+[7m  [0m [91m            ~~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m2[0m:[93m18[0m - [91merror[0m[
+90m TS2307: [0mCannot find module 'next/link' or its corresponding type declar
+ations.
+
+[7m2[0m import Link from 'next/link';
+[7m [0m [91m                 ~~~~~~~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m3[0m:[93m27[0m - [91merror[0m[
+90m TS2307: [0mCannot find module 'next/navigation' or its corresponding type 
+declarations.
+
+[7m3[0m import { useRouter } from 'next/navigation';
+[7m [0m [91m                          ~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m4[0m:[93m25[0m - [91merror[0m[
+90m TS2307: [0mCannot find module '@/lib/auth-context' or its corresponding ty
+pe declarations.
+
+[7m4[0m import { useAuth } from '@/lib/auth-context';
+[7m [0m [91m                        ~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m16[0m:[93m5[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m16[0m     <nav
+[7m  [0m [91m    ~~~~[0m
+[7m17[0m       className="fixed top-0 w-full h-20 flex items-center justify-b
+etween px-[5%] z-50"
+[7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m18[0m       style={{ background: 'var(--glass)', backdropFilter: 'blur(20p
+x)', borderBottom: '1px solid var(--surface)' }}
+[7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m19[0m     >
+[7m  [0m [91m~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m20[0m:[93m7[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m20[0m       <Link href="/" className="text-3xl font-black tracking-tight b
+g-gradient-to-r from-accent to-accent-light bg-clip-text text-transparent">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m24[0m:[93m7[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m24[0m       <div className="hidden md:flex gap-8">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m25[0m:[93m9[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m25[0m         <Link href="/" className="text-[var(--text-secondary)] hover
+:text-white font-medium transition-colors">Home</Link>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m26[0m:[93m9[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m26[0m         <Link href="/live" className="text-[var(--text-secondary)] h
+over:text-white font-medium transition-colors">Live</Link>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m27[0m:[93m9[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m27[0m         <Link href="/videos" className="text-[var(--text-secondary)]
+ hover:text-white font-medium transition-colors">Videos</Link>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m30[0m:[93m7[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m30[0m       <div className="flex items-center gap-3">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m32[0m:[93m11[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m32[0m           <>
+[7m  [0m [91m          ~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m33[0m:[93m13[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m33[0m             <Link href="/upload" className="btn-primary text-sm px-4
+ py-2">Upload</Link>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m34[0m:[93m13[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m34[0m             <button
+[7m  [0m [91m            ~~~~~~~[0m
+[7m35[0m               onClick={handleLogout}
+[7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m36[0m               className="text-[var(--text-secondary)] hover:text-whi
+te text-sm font-medium transition-colors px-3"
+[7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m37[0m             >
+[7m  [0m [91m~~~~~~~~~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m42[0m:[93m11[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m42[0m           <>
+[7m  [0m [91m          ~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m43[0m:[93m13[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m43[0m             <Link href="/login" className="text-[var(--text-secondar
+y)] hover:text-white text-sm font-medium transition-colors px-3">Sign In</Link>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/Navbar.tsx[0m:[93m44[0m:[93m13[0m - [91merror[0m
+[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m44[0m             <Link href="/register" className="btn-primary text-sm px
+-4 py-2">Register</Link>
+[7m  [0m [91m            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~[0m
+[96mnextjs/components/VideoCard.tsx[0m:[93m1[0m:[93m18[0m - [91merror[0
+m[90m TS2307: [0mCannot find module 'next/link' or its corresponding type dec
+larations.
+
+[7m1[0m import Link from 'next/link';
+[7m [0m [91m                 ~~~~~~~~~~~[0m
+[96mnextjs/components/VideoCard.tsx[0m:[93m2[0m:[93m19[0m - [91merror[0
+m[90m TS2307: [0mCannot find module 'next/image' or its corresponding type de
+clarations.
+
+[7m2[0m import Image from 'next/image';
+[7m [0m [91m                  ~~~~~~~~~~~~[0m
+[96mnextjs/components/VideoCard.tsx[0m:[93m15[0m:[93m5[0m - [91merror[0
+m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m15[0m     <Link href={`/watch/${video.id}`} className="block no-underline 
+text-inherit">
+[7m  [0m [91m    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/VideoCard.tsx[0m:[93m16[0m:[93m7[0m - [91merror[0
+m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m16[0m       <div className="card cursor-pointer">
+[7m  [0m [91m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/VideoCard.tsx[0m:[93m17[0m:[93m9[0m - [91merror[0
+m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m17[0m         <div className="relative w-full" style={{ aspectRatio: '16/9
+' }}>
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~[0m
+[96mnextjs/components/VideoCard.tsx[0m:[93m18[0m:[93m11[0m - [91merror[
+0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m 18[0m           <Image
+[7m   [0m [91m          ~~~~~~[0m
+[7m 19[0m             src={video.thumbnail_url}
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m 24[0m             unoptimized
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m 25[0m           />
+[7m   [0m [91m~~~~~~~~~~~~[0m
+[96mnextjs/components/VideoCard.tsx[0m:[93m27[0m:[93m9[0m - [91merror[0
+m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m27[0m         <div className="p-4">
+[7m  [0m [91m        ~~~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/VideoCard.tsx[0m:[93m28[0m:[93m11[0m - [91merror[
+0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m28[0m           <div className="font-bold text-base mb-2 truncate">{video.
+title}</div>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[
+0m
+[96mnextjs/components/VideoCard.tsx[0m:[93m29[0m:[93m11[0m - [91merror[
+0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m29[0m           <div className="text-sm" style={{ color: 'var(--text-secon
+dary)' }}>
+[7m  [0m [91m          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~[0m
+[96mnextjs/components/VideoCard.tsx[0m:[93m30[0m:[93m13[0m - [91merror[
+0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m30[0m             <span>{video.release_year}</span> Â· <span>{video.categor
+y}</span>
+[7m  [0m [91m            ~~~~~~[0m
+[96mnextjs/components/VideoCard.tsx[0m:[93m30[0m:[93m49[0m - [91merror[
+0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m30[0m             <span>{video.release_year}</span> Â· <span>{video.categor
+y}</span>
+[7m  [0m [91m                                                ~~~~~~[0m
+[96mnextjs/components/VideoCard.tsx[0m:[93m32[0m:[93m15[0m - [91merror[
+0m[90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m32[0m               <span className="ml-1" style={{ color: 'var(--accent-s
+econdary)' }}> ??{video.rating}</span>
+[7m  [0m [91m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~[0m
+[96mnextjs/lib/auth-context.tsx[0m:[93m2[0m:[93m77[0m - [91merror[0m[9
+0m TS2307: [0mCannot find module 'react' or its corresponding type declaration
+s.
+
+[7m2[0m import { createContext, useContext, useEffect, useReducer, ReactNode 
+} from 'react';
+[7m [0m [91m                                                                
+            ~~~~~~~[0m
+[96mnextjs/lib/auth-context.tsx[0m:[93m65[0m:[93m10[0m - [91merror[0m[
+90m TS17004: [0mCannot use JSX unless the '--jsx' flag is provided.
+
+[7m65[0m   return <AuthContext.Provider value={{ state, login, logout }}>{chi
+ldren}</AuthContext.Provider>;
+[7m  [0m [91m         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~[0m
+[96msrc/video/video.controller.ts[0m:[93m134[0m:[93m3[0m - [91merror[0m
+[90m TS1109: [0mExpression expected.
+
+[7m134[0m   )
+[7m   [0m [91m  ~[0m
+[96msrc/video/video.controller.ts[0m:[93m135[0m:[93m3[0m - [91merror[0m
+[90m TS1434: [0mUnexpected keyword or identifier.
+
+[7m135[0m   async uploadSubmit(
+[7m   [0m [91m  ~~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m135[0m:[93m3[0m - [91merror[0m
+[90m TS2304: [0mCannot find name 'async'.
+
+[7m135[0m   async uploadSubmit(
+[7m   [0m [91m  ~~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m135[0m:[93m9[0m - [91merror[0m
+[90m TS2304: [0mCannot find name 'uploadSubmit'.
+
+[7m135[0m   async uploadSubmit(
+[7m   [0m [91m        ~~~~~~~~~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m136[0m:[93m12[0m - [91merror[0
+m[90m TS1109: [0mExpression expected.
+
+[7m136[0m     @Body() body: any,
+[7m   [0m [91m           [0m
+[96msrc/video/video.controller.ts[0m:[93m136[0m:[93m13[0m - [91merror[0
+m[90m TS1005: [0m',' expected.
+
+[7m136[0m     @Body() body: any,
+[7m   [0m [91m            ~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m136[0m:[93m13[0m - [91merror[0
+m[90m TS2552: [0mCannot find name 'body'. Did you mean 'Body'?
+
+[7m136[0m     @Body() body: any,
+[7m   [0m [91m            ~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m136[0m:[93m17[0m - [91merror[0
+m[90m TS1005: [0m',' expected.
+
+[7m136[0m     @Body() body: any,
+[7m   [0m [91m                ~[0m
+[96msrc/video/video.controller.ts[0m:[93m136[0m:[93m19[0m - [91merror[0
+m[90m TS2693: [0m'any' only refers to a type, but is being used as a value he
+re.
+
+[7m136[0m     @Body() body: any,
+[7m   [0m [91m                  ~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m137[0m:[93m21[0m - [91merror[0
+m[90m TS1109: [0mExpression expected.
+
+[7m137[0m     @UploadedFiles()
+[7m   [0m [91m                    [0m
+[96msrc/video/video.controller.ts[0m:[93m138[0m:[93m5[0m - [91merror[0m
+[90m TS1005: [0m',' expected.
+
+[7m138[0m     files: {
+[7m   [0m [91m    ~~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m138[0m:[93m5[0m - [91merror[0m
+[90m TS2552: [0mCannot find name 'files'. Did you mean 'File'?
+
+[7m138[0m     files: {
+[7m   [0m [91m    ~~~~~[0m
+
+  [96mnode_modules/typescript/lib/lib.dom.d.ts[0m:[93m11629[0m:[93m13[0m
+    [7m11629[0m declare var File: {
+    [7m     [0m [96m            ~~~~[0m
+    'File' is declared here.
+[96msrc/video/video.controller.ts[0m:[93m138[0m:[93m10[0m - [91merror[0
+m[90m TS1005: [0m',' expected.
+
+[7m138[0m     files: {
+[7m   [0m [91m         ~[0m
+[96msrc/video/video.controller.ts[0m:[93m139[0m:[93m19[0m - [91merror[0
+m[90m TS2708: [0mCannot use namespace 'Express' as a value.
+
+[7m139[0m       thumbnail?: Express.Multer.File[];
+[7m   [0m [91m                  ~~~~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m139[0m:[93m39[0m - [91merror[0
+m[90m TS1011: [0mAn element access expression should take an argument.
+
+[7m139[0m       thumbnail?: Express.Multer.File[];
+[7m   [0m [91m                                      [0m
+[96msrc/video/video.controller.ts[0m:[93m139[0m:[93m40[0m - [91merror[0
+m[90m TS1005: [0m',' expected.
+
+[7m139[0m       thumbnail?: Express.Multer.File[];
+[7m   [0m [91m                                       ~[0m
+[96msrc/video/video.controller.ts[0m:[93m140[0m:[93m15[0m - [91merror[0
+m[90m TS2708: [0mCannot use namespace 'Express' as a value.
+
+[7m140[0m       video?: Express.Multer.File[];
+[7m   [0m [91m              ~~~~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m140[0m:[93m35[0m - [91merror[0
+m[90m TS1011: [0mAn element access expression should take an argument.
+
+[7m140[0m       video?: Express.Multer.File[];
+[7m   [0m [91m                                  [0m
+[96msrc/video/video.controller.ts[0m:[93m140[0m:[93m36[0m - [91merror[0
+m[90m TS1005: [0m',' expected.
+
+[7m140[0m       video?: Express.Multer.File[];
+[7m   [0m [91m                                   ~[0m
+[96msrc/video/video.controller.ts[0m:[93m142[0m:[93m11[0m - [91merror[0
+m[90m TS1109: [0mExpression expected.
+
+[7m142[0m     @Res() res: Response,
+[7m   [0m [91m          [0m
+[96msrc/video/video.controller.ts[0m:[93m142[0m:[93m12[0m - [91merror[0
+m[90m TS1005: [0m',' expected.
+
+[7m142[0m     @Res() res: Response,
+[7m   [0m [91m           ~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m142[0m:[93m12[0m - [91merror[0
+m[90m TS2304: [0mCannot find name 'res'.
+
+[7m142[0m     @Res() res: Response,
+[7m   [0m [91m           ~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m142[0m:[93m15[0m - [91merror[0
+m[90m TS1005: [0m',' expected.
+
+[7m142[0m     @Res() res: Response,
+[7m   [0m [91m              ~[0m
+[96msrc/video/video.controller.ts[0m:[93m143[0m:[93m5[0m - [91merror[0m
+[90m TS1005: [0m';' expected.
+
+[7m143[0m   ) {
+[7m   [0m [91m    ~[0m
+[96msrc/video/video.controller.ts[0m:[93m144[0m:[93m82[0m - [91merror[0
+m[90m TS2552: [0mCannot find name 'body'. Did you mean 'Body'?
+
+[7m144[0m     const { title = 'Untitled', description = '', category = 'Uncat
+egorized' } = body;
+[7m   [0m [91m                                                              
+                   ~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m147[0m:[93m9[0m - [91merror[0m
+[90m TS2304: [0mCannot find name 'files'.
+
+[7m147[0m     if (files?.thumbnail?.[0]) {
+[7m   [0m [91m        ~~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m148[0m:[93m45[0m - [91merror[0
+m[90m TS2304: [0mCannot find name 'files'.
+
+[7m148[0m       thumbnailUrl = `/uploads/thumbnails/${files.thumbnail[0].file
+name}`;
+[7m   [0m [91m                                            ~~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m151[0m:[93m10[0m - [91merror[0
+m[90m TS2304: [0mCannot find name 'files'.
+
+[7m151[0m     if (!files?.video?.[0]) {
+[7m   [0m [91m         ~~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m152[0m:[93m14[0m - [91merror[0
+m[90m TS2304: [0mCannot find name 'res'.
+
+[7m152[0m       return res.render('upload', {
+[7m   [0m [91m             ~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m158[0m:[93m41[0m - [91merror[0
+m[90m TS2304: [0mCannot find name 'files'.
+
+[7m158[0m     const videoUrl = `/uploads/videos/${files.video[0].filename}`;
+[7m   [0m [91m                                        ~~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m159[0m:[93m11[0m - [91merror[0
+m[90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m159[0m     await this.videoService.create({
+[7m   [0m [91m          ~~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m169[0m:[93m12[0m - [91merror[0
+m[90m TS2304: [0mCannot find name 'res'.
+
+Found 280 error(s).
+
+[7m169[0m     return res.redirect('/');
+[7m   [0m [91m           ~~~[0m
+[96msrc/video/video.controller.ts[0m:[93m171[0m:[93m1[0m - [91merror[0m
+[90m TS1128: [0mDeclaration or statement expected.
+
+[7m171[0m }
+[7m   [0m [91m~[0m
+[96msrc/video/video.service.ts[0m:[93m84[0m:[93m3[0m - [91merror[0m[90
+m TS1128: [0mDeclaration or statement expected.
+
+[7m84[0m   private async seed(): Promise<void> {
+[7m  [0m [91m  ~~~~~~~[0m
+[96msrc/video/video.service.ts[0m:[93m84[0m:[93m11[0m - [91merror[0m[9
+0m TS1434: [0mUnexpected keyword or identifier.
+
+[7m84[0m   private async seed(): Promise<void> {
+[7m  [0m [91m          ~~~~~[0m
+[96msrc/video/video.service.ts[0m:[93m84[0m:[93m11[0m - [91merror[0m[9
+0m TS2304: [0mCannot find name 'async'.
+
+[7m84[0m   private async seed(): Promise<void> {
+[7m  [0m [91m          ~~~~~[0m
+[96msrc/video/video.service.ts[0m:[93m84[0m:[93m17[0m - [91merror[0m[9
+0m TS2304: [0mCannot find name 'seed'.
+
+[7m84[0m   private async seed(): Promise<void> {
+[7m  [0m [91m                ~~~~[0m
+[96msrc/video/video.service.ts[0m:[93m84[0m:[93m23[0m - [91merror[0m[9
+0m TS1005: [0m';' expected.
+
+[7m84[0m   private async seed(): Promise<void> {
+[7m  [0m [91m                      ~[0m
+[96msrc/video/video.service.ts[0m:[93m84[0m:[93m25[0m - [91merror[0m[9
+0m TS2365: [0mOperator '>' cannot be applied to types 'boolean' and '{ const: 
+any; if(count: any): any; }'.
+
+[7m84[0m   private async seed(): Promise<void> {
+[7m  [0m [91m                        ~~~~~~~~~~~~~~~[0m
+[7m85[0m     const count = await this.videoRepository.count();
+[7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m86[0m     if (count > 0) return;
+[7m  [0m [91m~~~~~~~~~~~~~[0m
+[96msrc/video/video.service.ts[0m:[93m84[0m:[93m25[0m - [91merror[0m[9
+0m TS2365: [0mOperator '>' cannot be applied to types 'boolean' and 'number'.
+
+[7m84[0m   private async seed(): Promise<void> {
+[7m  [0m [91m                        ~~~~~~~~~~~~~~~[0m
+[7m85[0m     const count = await this.videoRepository.count();
+[7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m86[0m     if (count > 0) return;
+[7m  [0m [91m~~~~~~~~~~~~~~~~~[0m
+[96msrc/video/video.service.ts[0m:[93m84[0m:[93m33[0m - [91merror[0m[9
+0m TS2532: [0mObject is possibly 'undefined'.
+
+[7m84[0m   private async seed(): Promise<void> {
+[7m  [0m [91m                                ~~~~[0m
+[96msrc/video/video.service.ts[0m:[93m84[0m:[93m37[0m - [91merror[0m[9
+0m TS1109: [0mExpression expected.
+
+[7m84[0m   private async seed(): Promise<void> {
+[7m  [0m [91m                                    ~[0m
+[96msrc/video/video.service.ts[0m:[93m85[0m:[93m11[0m - [91merror[0m[9
+0m TS1005: [0m':' expected.
+
+[7m85[0m     const count = await this.videoRepository.count();
+[7m  [0m [91m          ~~~~~[0m
+[96msrc/video/video.service.ts[0m:[93m85[0m:[93m11[0m - [91merror[0m[9
+0m TS2304: [0mCannot find name 'count'.
+
+[7m85[0m     const count = await this.videoRepository.count();
+[7m  [0m [91m          ~~~~~[0m
+[96msrc/video/video.service.ts[0m:[93m85[0m:[93m25[0m - [91merror[0m[9
+0m TS2532: [0mObject is possibly 'undefined'.
+
+[7m85[0m     const count = await this.videoRepository.count();
+[7m  [0m [91m                        ~~~~[0m
+[96msrc/video/video.service.ts[0m:[93m85[0m:[93m53[0m - [91merror[0m[9
+0m TS1005: [0m',' expected.
+
+[7m85[0m     const count = await this.videoRepository.count();
+[7m  [0m [91m                                                    ~[0m
+[96msrc/video/video.service.ts[0m:[93m86[0m:[93m15[0m - [91merror[0m[9
+0m TS1005: [0m',' expected.
+
+[7m86[0m     if (count > 0) return;
+[7m  [0m [91m              ~[0m
+[96msrc/video/video.service.ts[0m:[93m86[0m:[93m18[0m - [91merror[0m[9
+0m TS1005: [0m';' expected.
+
+[7m86[0m     if (count > 0) return;
+[7m  [0m [91m                 ~[0m
+[96msrc/video/video.service.ts[0m:[93m128[0m:[93m13[0m - [91merror[0m[
+90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m128[0m       await this.videoRepository.save(this.videoRepository.create(v
+));
+[7m   [0m [91m            ~~~~[0m
+[96msrc/video/video.service.ts[0m:[93m128[0m:[93m39[0m - [91merror[0m[
+90m TS2532: [0mObject is possibly 'undefined'.
+
+[7m128[0m       await this.videoRepository.save(this.videoRepository.create(v
+));
+[7m   [0m [91m                                      ~~~~[0m
+[96msrc/video/video.service.ts[0m:[93m130[0m:[93m3[0m - [91merror[0m[9
+0m TS1128: [0mDeclaration or statement expected.
+
+[7m130[0m   }
+[7m   [0m [91m  ~[0m
+[96msrc/video/video.service.ts[0m:[93m131[0m:[93m1[0m - [91merror[0m[9
+0m TS1128: [0mDeclaration or statement expected.
+
+[7m131[0m }
+[7m   [0m [91m~[0m
+
+

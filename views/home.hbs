@@ -1,0 +1,62 @@
+<!-- Hero Section -->
+<section class="hero animate-fade-in">
+    {{#if heroVideo}}
+        <img src="{{heroVideo.thumbnail_url}}" alt="Hero Background" class="hero-video">
+        <div class="hero-content">
+            <span style="background: rgba(138, 63, 252, 0.2); color: var(--accent-secondary); padding: 5px 15px; border-radius: 20px; font-weight: 600; font-size: 0.8rem; border: 1px solid var(--accent-primary); margin-bottom: 20px; display: inline-block;">NEW RELEASE</span>
+            <h1>{{heroVideo.title}}</h1>
+            <p>{{heroVideo.description}}</p>
+            <div style="display: flex; gap: 15px;">
+                <a href="/watch/{{heroVideo.id}}" class="btn btn-primary" style="display: flex; align-items: center; gap: 10px;">
+                    <i data-lucide="play"></i> Watch Now
+                </a>
+                <a href="#" class="btn" style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); display: flex; align-items: center; gap: 10px;">
+                    <i data-lucide="info"></i> More Info
+                </a>
+            </div>
+        </div>
+    {{/if}}
+</section>
+
+<!-- Trending Grid -->
+<div class="container animate-fade-in" style="animation-delay: 0.2s;">
+    <h2 class="section-title"><i data-lucide="trending-up"></i> Trending Now</h2>
+    <div class="video-grid">
+        {{#each videos}}
+            <a href="/watch/{{this.id}}" style="text-decoration: none; color: inherit;">
+                <div class="video-card">
+                    <img src="{{this.thumbnail_url}}" alt="{{this.title}}" class="video-thumb">
+                    <div class="video-info">
+                        <div class="video-title">{{this.title}}</div>
+                        <div class="video-meta">
+                            <span>{{this.release_year}}</span> •
+                            <span>{{this.category}}</span> •
+                            <span style="color: var(--accent-secondary);"><i data-lucide="star" style="width: 14px; height: 14px; vertical-align: middle;"></i> {{this.rating}}</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        {{/each}}
+    </div>
+</div>
+
+<!-- More to Explore -->
+<div class="container animate-fade-in" style="animation-delay: 0.4s; padding-top: 0;">
+    <h2 class="section-title"><i data-lucide="layout-grid"></i> More to Explore</h2>
+    <div class="video-grid">
+        {{#each videos}}
+            <a href="/watch/{{this.id}}" style="text-decoration: none; color: inherit;">
+                <div class="video-card">
+                    <img src="{{this.thumbnail_url}}" alt="{{this.title}}" class="video-thumb">
+                    <div class="video-info">
+                        <div class="video-title">{{this.title}}</div>
+                        <div class="video-meta">
+                            <span>{{this.release_year}}</span> •
+                            <span>{{this.category}}</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        {{/each}}
+    </div>
+</div>
